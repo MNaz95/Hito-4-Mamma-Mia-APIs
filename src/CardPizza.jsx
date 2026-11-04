@@ -6,8 +6,15 @@ function CardPizza({ name, price, ingredients, img }) {
 
             <h3>Pizza {name}</h3>
 
+
             <p>Ingredientes:</p>
-            <p> {ingredients.join(", ")}</p>
+
+            <ul>
+                {ingredients.map((ingredient, index) => (
+                    <li key={index}>{ingredient}</li>
+                ))}
+            </ul>
+
 
             <h4>Precio: ${price.toLocaleString("es-CL")}</h4>
 
