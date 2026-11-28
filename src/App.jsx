@@ -7,16 +7,23 @@ import Register from './Register'
 import Login from './Login'
 import Cart from './Cart'
 
+import Pizza from './Pizza'
+
+
 function App() {
   return (
     <>
       <Navbar />
 
+
+
       {/* <Home /> */}
+      <Pizza />
+
       {/* <Register /> */}
       {/* <Login /> */}
+      {/* <Cart /> */}
 
-      <Cart />
 
       <Footer />
     </>
